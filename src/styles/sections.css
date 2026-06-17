@@ -1,0 +1,205 @@
+.about__tagrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.8rem; }
+.about__arrow { width: 60px; color: var(--blue); transform: rotate(8deg); }
+.about__text {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 4.2vw, 3.1rem);
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  max-width: min(96%, 20em);
+}
+.about__word { display: inline-block; margin-right: 0.26em; }
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+.stat {
+  background: var(--tint);
+  border: var(--bd);
+  border-radius: 26px;
+  box-shadow: var(--sh-lg);
+  padding: clamp(1.3rem, 2.4vw, 1.8rem);
+  cursor: default;
+}
+.stat__emoji { font-size: 2rem; display: block; margin-bottom: 0.7rem; }
+.stat__value {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 5.5vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  display: flex;
+  align-items: baseline;
+}
+.stat__suffix { font-size: 0.6em; }
+.stat__label { margin-top: 0.7rem; font-weight: 600; line-height: 1.35; }
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.4rem, 4vh, 2.6rem);
+  padding-bottom: 1rem;
+}
+.stack__item { position: sticky; top: calc(94px + var(--i) * 26px); }
+.xp {
+  background: var(--tint);
+  border: var(--bd);
+  border-radius: 30px;
+  box-shadow: var(--sh-lg);
+  padding: clamp(1.6rem, 3vw, 2.6rem);
+}
+.xp__head { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.1rem; }
+.xp__emoji {
+  font-size: 1.5rem;
+  display: grid; place-items: center;
+  width: 48px; height: 48px;
+  background: var(--cream);
+  border: var(--bd);
+  border-radius: 14px;
+  box-shadow: var(--sh);
+}
+.xp__period {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--cream);
+  border: var(--bd);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+}
+.xp__index {
+  margin-left: auto;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--accent);
+  opacity: 0.5;
+  line-height: 1;
+}
+.xp__role {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(1.4rem, 3.2vw, 2.3rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.xp__org {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0.5rem 0 1.2rem;
+}
+.xp__orgstar { width: 16px; color: var(--accent); }
+.xp__points { display: grid; gap: 0.7rem; }
+.xp__points li {
+  position: relative;
+  padding-left: 1.7rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.xp__points li::before {
+  content: '';
+  position: absolute; left: 0; top: 0.45em;
+  width: 12px; height: 12px;
+  background: var(--accent);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  transform: rotate(45deg);
+}
+
+.proj__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+.proj {
+  position: relative;
+  background: var(--tint);
+  border: var(--bd);
+  border-radius: 28px;
+  box-shadow: var(--sh-lg);
+  padding: clamp(1.5rem, 2.6vw, 2.2rem);
+}
+.proj__top { display: flex; justify-content: space-between; font-family: var(--display); font-weight: 800; margin-bottom: 0.8rem; }
+.proj__num { color: var(--accent); }
+.proj__year { color: var(--ink-soft); }
+.proj__title { font-family: var(--display); font-weight: 800; font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -0.02em; }
+.proj__summary { font-weight: 500; margin: 0.6rem 0 1rem; }
+.proj__tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.proj__tags li { font-family: var(--display); font-weight: 700; font-size: 0.78rem; background: var(--cream); border: var(--bd); border-radius: 999px; padding: 0.25rem 0.7rem; }
+.proj__arrow { position: absolute; top: 1.4rem; right: 1.4rem; font-size: 1.4rem; color: var(--accent); }
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+.skillcard {
+  background: var(--cream);
+  border: var(--bd);
+  border-radius: 28px;
+  box-shadow: var(--sh-lg);
+  padding: clamp(1.5rem, 2.6vw, 2rem);
+}
+.skillcard__heading {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-bottom: 1.1rem;
+}
+.skillcard__items { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+.chip {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: var(--tint);
+  border: var(--bd);
+  border-radius: 999px;
+  padding: 0.5rem 0.95rem;
+  cursor: default;
+}
+
+.edu {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+.edu__left, .edu__right {
+  border: var(--bd);
+  border-radius: 28px;
+  box-shadow: var(--sh-lg);
+  padding: clamp(1.6rem, 3vw, 2.4rem);
+}
+.edu__left { position: relative; background: var(--yellow-tint); }
+.edu__spark { position: absolute; top: 1.3rem; right: 1.3rem; width: 30px; color: var(--red); }
+.edu__school { font-family: var(--display); font-weight: 800; font-size: clamp(1.6rem, 3.4vw, 2.5rem); letter-spacing: -0.02em; line-height: 1.04; }
+.edu__credential { font-weight: 600; margin: 0.8rem 0 0.3rem; }
+.edu__date { font-family: var(--display); font-weight: 700; color: var(--blue); }
+.edu__courses { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+.edu__courses li { font-family: var(--display); font-weight: 700; font-size: 0.78rem; background: var(--cream); border: var(--bd); border-radius: 999px; padding: 0.3rem 0.7rem; }
+.edu__right {
+  background: var(--green-tint);
+  display: flex; flex-direction: column;
+  align-items: flex-start; justify-content: center;
+  gap: 1rem;
+}
+.edu__gpa { display: flex; align-items: baseline; gap: 0.3rem; flex-wrap: wrap; }
+.edu__gpa-num { font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green); letter-spacing: -0.03em; }
+.edu__gpa-of { font-family: var(--display); font-weight: 700; color: var(--ink-soft); }
+.edu__gpa-label { font-family: var(--display); font-weight: 800; }
+.edu__honour {
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--ink);
+  background: var(--yellow);
+  border: var(--bd);
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  box-shadow: var(--sh);
+}

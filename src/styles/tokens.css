@@ -1,0 +1,33 @@
+:root {
+  --cream:   #fff7ec;
+  --ink:     #20222b;
+  --ink-soft:#5f626f;
+
+  --red:    #ff4d5e;  --red-tint:    #ffe1e3;
+  --blue:   #3b7dff;  --blue-tint:   #e3ecff;
+  --green:  #1fbf75;  --green-tint:  #d6f4e6;
+  --yellow: #ffc42e;  --yellow-tint: #fff0c6;
+  --teal:   #11b5c4;  --teal-tint:   #d3f1f4;
+  --pink:   #ff4da6;  --pink-tint:   #ffdcee;
+
+  --accent: var(--red);
+  --tint: var(--red-tint);
+
+  --sh:    4px 4px 0 var(--ink);
+  --sh-lg: 7px 7px 0 var(--ink);
+  --bd: 2.5px solid var(--ink);
+
+  --display: 'Gabarito', 'Segoe UI', system-ui, sans-serif;
+  --serif:   'Fraunces', Georgia, serif;
+  --body:    'Hanken Grotesk', 'Segoe UI', system-ui, sans-serif;
+
+  --pad: clamp(1.25rem, 5vw, 6rem);
+  --maxw: 1180px;
+}
+
+.tag--red,   .stat--red,   .xp--red,   .skillcard--red,   .proj--red   { --accent: var(--red);    --tint: var(--red-tint); }
+.tag--blue,  .stat--blue,  .xp--blue,  .skillcard--blue,  .proj--blue  { --accent: var(--blue);   --tint: var(--blue-tint); }
+.tag--green, .stat--green, .xp--green, .skillcard--green, .proj--green { --accent: var(--green);  --tint: var(--green-tint); }
+.tag--yellow,.stat--yellow,.xp--yellow,.skillcard--yellow,.proj--yellow{ --accent: var(--yellow); --tint: var(--yellow-tint); }
+.tag--teal,  .stat--teal,  .xp--teal,  .skillcard--teal,  .proj--teal  { --accent: var(--teal);   --tint: var(--teal-tint); }
+.tag--pink,  .stat--pink,  .xp--pink,  .skillcard--pink,  .proj--pink  { --accent: var(--pink);   --tint: var(--pink-tint); }

@@ -1,0 +1,26 @@
+@media (max-width: 900px) {
+  .stats__grid { grid-template-columns: repeat(2, 1fr); }
+  .proj__grid { grid-template-columns: 1fr; }
+  .edu { grid-template-columns: 1fr; }
+  .hero__badgewrap { display: none; }
+}
+@media (max-width: 680px) {
+  .nav__links { display: none; }
+  .hero__blob1, .hero__blob2 { opacity: 0.7; }
+}
+@media (max-width: 460px) {
+  .stats__grid { grid-template-columns: 1fr; }
+  .hero__scroll { display: none; }
+  .stack__item { position: static; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee__track { animation: none; }
+  .circlebadge__svg { animation: none; }
+}

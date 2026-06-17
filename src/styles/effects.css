@@ -1,0 +1,8 @@
+.confetti-wrap { position: relative; display: inline-flex; }
+.confetti-origin { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 60; }
+.confetti-bit { position: absolute; width: 11px; height: 11px; top: 0; left: 0; }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes wave { 0%, 60%, 100% { transform: rotate(0deg); } 15% { transform: rotate(16deg); } 30% { transform: rotate(-10deg); } 45% { transform: rotate(14deg); } }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
